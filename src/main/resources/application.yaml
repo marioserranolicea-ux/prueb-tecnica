@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: product
+  cloud:
+    config:
+      enabled: false
+resilience4j:
+  circuitbreaker:
+    instances:
+      productClient:
+        registerHealthIndicator: true
+        slidingWindowSize: 10
+        minimumNumberOfCalls: 5
+        failureRateThreshold: 50
+        waitDurationInOpenState: 10s
+        permittedNumberOfCallsInHalfOpenState: 3
+  retry:
+    instances:
+      productClient:
+        maxAttempts: 3
+        waitDuration: 2s
+
