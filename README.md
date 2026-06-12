@@ -1,6 +1,6 @@
-# 📦 Product Service API
+# 📦 Inventory Service API
 
-Este servicio expone un endpoint REST para buscar productos en la base de datos MongoDB y devolverlos como DTO enriquecidos con información de inventario.
+Este servicio expone un endpoint REST para buscar stock de productos.
 
 ---
 
